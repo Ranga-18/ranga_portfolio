@@ -1,6 +1,18 @@
+
 // Add a new project by copying one object. `links` is optional.
 
 export const projects = [
+  {
+    when: 'Dec 2026 – Present · Currently Building · Live Demo Expected: Dec 11, 2026',
+    title: 'Real-World Problem Discovery & Collaboration Platform',
+    points: [
+      'Developing a platform that connects individuals, students, developers, startups and organizations to share real-world problems and collaborate on practical solutions.',
+      'Designing public, restricted and invitation-only problem publishing with domain-based discovery, skill-based filtering and personalized problem exploration.',
+      'Building collaboration workflows that enable individuals and teams to express interest, connect with problem owners and work together on solutions.',
+      'Planning a scalable backend architecture with user authentication, role-based permissions, problem management, collaboration requests and solution tracking.',
+    ],
+    tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
+  },
   {
     when: 'Full-stack · Live',
     title: 'LinkedIn Post Generator',
@@ -25,7 +37,9 @@ export const projects = [
       'Time-limited access lets records be shared temporarily and securely.',
     ],
     tags: ['FastAPI', 'Ganache', 'MySQL'],
-    links: [{ label: 'GitHub', href: 'https://github.com/Ranga-18/Healthcare_Blockchain' }],
+    links: [
+      { label: 'GitHub', href: 'https://github.com/Ranga-18/Healthcare_Blockchain' },
+    ],
   },
   {
     when: 'Jan 2025 – Apr 2025',

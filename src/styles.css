@@ -148,7 +148,7 @@ button.btn.p{background:var(--acc);color:var(--ink)}
 .foot-link svg{width:16px;height:16px}
 .nav-social{flex:none}
 /* projects */
-.pg{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+/* .pg{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))} */
 .proj{display:flex;flex-direction:column}
 .proj .tags{margin-top:auto;padding-top:16px}
 .plinks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font:500 13px var(--mono)}
@@ -166,3 +166,184 @@ button.btn.p{background:var(--acc);color:var(--ink)}
 .form-status.ok{color:var(--acc)}
 .form-status.err{color:var(--err)}
 button.btn:disabled{opacity:.6;cursor:progress}
+
+
+/* Projects sliding carousel */
+.project-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 42px;
+}
+
+.project-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.project-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 2px;
+}
+
+.project-slide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.project-slide-grid .proj {
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+}
+
+.project-slide-grid .proj ul {
+  flex-grow: 1;
+}
+
+/* Navigation arrows */
+.project-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--acc);
+
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s, border-color .2s, opacity .2s;
+}
+
+.project-arrow:hover:not(:disabled) {
+  border-color: var(--acc);
+  background: var(--glow);
+}
+
+.project-arrow:disabled {
+  opacity: .2;
+  cursor: not-allowed;
+}
+
+.project-arrow-left {
+  left: 0;
+}
+
+.project-arrow-right {
+  right: 0;
+}
+
+/* Slide indicators */
+.project-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 24px;
+}
+
+.project-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: var(--muted);
+  opacity: .4;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.project-dot.active {
+  width: 24px;
+  background: var(--acc);
+  opacity: 1;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .project-carousel {
+    padding: 0 32px;
+  }
+
+  .project-slide-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-arrow {
+    width: 28px;
+    height: 28px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .project-carousel {
+    padding: 0 26px;
+  }
+
+  .project-slide-grid .proj {
+    padding: 18px;
+  }
+}
+
+/* Equal dimensions for every project card */
+.project-slide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.project-slide-grid .proj {
+  width: 100%;
+  height: 420px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* Keep project content organized */
+.project-slide-grid .proj h3 {
+  min-height: 44px;
+}
+
+.project-slide-grid .proj ul {
+  flex-grow: 1;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .project-slide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-slide-grid .proj {
+    height: 420px;
+    min-height: 420px;
+  }
+}
