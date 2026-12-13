@@ -12,7 +12,7 @@ export const projects = [
     ],
     tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
     links: [
-      { label: 'Visit ProblemConnect', href: 'https://ranga-nathan.vercel.app/' },
+      { label: 'Visit ProblemConnect', href: 'https://problemconnect.vercel.app/#welcome' },
       { label: 'GitHub', href: 'https://github.com/Ranga-18/problemconnect' },
     ],
   },
