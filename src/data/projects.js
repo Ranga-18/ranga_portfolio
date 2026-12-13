@@ -3,15 +3,18 @@
 
 export const projects = [
   {
-    when: 'Dec 2026 – Present · Currently Building · Live Demo Expected: Dec 11, 2026',
-    title: 'Real-World Problem Discovery & Collaboration Platform',
+    when: 'Live · Project',
+    title: 'ProblemConnect',
     points: [
-      'Developing a platform that connects individuals, students, developers, startups and organizations to share real-world problems and collaborate on practical solutions.',
-      'Designing public, restricted and invitation-only problem publishing with domain-based discovery, skill-based filtering and personalized problem exploration.',
-      'Building collaboration workflows that enable individuals and teams to express interest, connect with problem owners and work together on solutions.',
-      'Planning a scalable backend architecture with user authentication, role-based permissions, problem management, collaboration requests and solution tracking.',
+      'A place where people and organizations can post real problems they need help solving.',
+      'Browse problems by topic and find ones that match your interests or skills.',
+      'Connect with the people who posted them and work together on practical solutions.',
     ],
     tags: ['React', 'TypeScript', 'Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy'],
+    links: [
+      { label: 'Visit ProblemConnect', href: 'https://ranga-nathan.vercel.app/' },
+      { label: 'GitHub', href: 'https://github.com/Ranga-18/problemconnect' },
+    ],
   },
   {
     when: 'Full-stack · Live',
